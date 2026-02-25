@@ -1,0 +1,10 @@
+:root{
+    --mainBg: #1E171C;
+    --accent: #EC994B;
+    --mainText:#EAEAEA;
+    --secondaryBg: #221C21;
+    --grey: #D0C1D7;
+    --textGradient:  linear-gradient(180deg, #EEE9E3 65%, #1E171C 92%);
+    --gradient1: linear-gradient(149deg, rgba(255, 255, 255, 0.26) -4.46%, rgba(231, 238, 227, 0.26) 14.51%, rgba(255, 191, 107, 0.00) 68.67%);
+    --gradient2: linear-gradient(198deg, rgba(231, 238, 227, 0.25) 31.36%, rgba(255, 191, 107, 0.00) 87.48%);
+}
