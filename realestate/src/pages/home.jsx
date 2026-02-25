@@ -6,6 +6,7 @@ const Home = () => {
     return ( <>
     <header>
         <Navbar />
+        <h1>suhdsh</h1>
     </header>
     </> );
 }
