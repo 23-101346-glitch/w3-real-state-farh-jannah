@@ -5,7 +5,6 @@ const Navbar = () => {
     <Navitem1 link="/home" title="Home" />
     <Navitem1 link="/home" title="Home" />
     <Navitem1 link="/home" title="Home" />
-
     </> );
 }
  
