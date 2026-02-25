@@ -1,3 +1,14 @@
+*{
+    margin: 0;
+    padding: 0;
+    color: var(--mainText);
+    transition: all 0.2s ease-in-out;
+    scroll-behavior: smooth;
+    text-align: center;
+    font-family: Sora;
+}
 body{
-    background-color: var(--mainBg)
+    background-color: var(--mainBg);
+    width: 100%;
+    margin: 0 auto;
 }
