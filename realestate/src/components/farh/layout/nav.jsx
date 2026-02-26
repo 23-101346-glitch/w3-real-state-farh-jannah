@@ -10,7 +10,8 @@ const Navbar = () => {
         </div>
         <ul>
             <Navitem1 link="/" title="Home" />
-            
+            <Navitem1 link="/properties" title="Properties" />
+            <Navitem1 link="/details" title="Details" />
         </ul>
     </header>
     </> );
