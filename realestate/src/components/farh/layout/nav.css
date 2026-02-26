@@ -3,21 +3,27 @@ header{
     width: 100%;
     position: fixed;
     backdrop-filter: blur(20px);
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
     gap: 10px;
+    height: 69px;
+    padding: 0 72px;
+}
+ul{
+    display: flex;
+    width: 358px;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;
+    list-style: none;
 }
 nav{
-    display: inline-flex;
+    display: flex;
     align-items: center;
     gap: 14px;
     justify-content: space-between;
     width: 100%;
     text-wrap: nowrap;
-    margin: 0 5px;
+    
 }
-@media (0px <= width <= 600px) {
-    nav{
-    display: none;
-}
-}
+

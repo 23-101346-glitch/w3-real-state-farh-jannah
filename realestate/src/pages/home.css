@@ -6,9 +6,11 @@
     scroll-behavior: smooth;
     text-align: center;
     font-family: Sora;
+    box-sizing: border-box;
 }
 body{
     background-color: var(--mainBg);
     width: 100%;
     margin: 0 auto;
+    height: 3000px;
 }
