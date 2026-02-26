@@ -27,3 +27,15 @@ nav{
     width: 100%;
     text-wrap: nowrap;
 }
+.logo{
+    width: 289px;
+    display: flex;
+}
+.logo img{
+    width: 58px;
+}
+.btnFlex{
+    display: flex;
+align-items: center;
+gap: 22px;
+}
