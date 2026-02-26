@@ -8,6 +8,7 @@ import Button1 from '../components/farh/common/button';
 
 import heroimg1 from './../assets/heroimg02.png'
 import arrow1 from './../assets/arrow.svg'
+import SecHead from '../components/farh/layout/secHeading';
 
 const Home = () => {
     return ( <>
@@ -22,6 +23,11 @@ const Home = () => {
                     <Stat num="87+" title="Original Sites" style1="stat1" />
                     <Stat num="25" title="Installations" style1="stat2" />
                 <Button1 className="heroBtn" style2="btn1"  cta="Start Exploring" icon={arrow1} />
+                </div>
+            </section>
+            <section>
+                <div className="container">
+                    <SecHead style3='secHeading1' title='Why choose us?' sub1="The real deal." sub2="Explore handpicked residential and commercial projects across Egypt." />
                 </div>
             </section>
         </main>

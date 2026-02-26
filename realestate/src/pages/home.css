@@ -59,7 +59,7 @@ section{
     display: flex;
     align-items: center;
     justify-content: center;
-    margin: 100px auto;
+    margin: 100px auto 200px auto;
 }
 .container{
     display: flex;
