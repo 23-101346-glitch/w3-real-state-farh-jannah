@@ -1,7 +1,8 @@
 import React from 'react';
+import './button.css'
 const Button1 = (props) => {
     return ( <>
-    <button>
+    <button className={props.style2}>
         <img src={props.icon} alt="" />
         {props.cta}
     </button>

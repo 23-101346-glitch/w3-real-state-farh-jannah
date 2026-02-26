@@ -1,0 +1,20 @@
+.btn1{
+    display: flex;
+    padding: 15px 22px;
+    align-items: center;
+    box-sizing: border-box;
+    gap: 7px;
+    border-radius: 31px;
+    background: var(--accent);
+    color: var(--mainBg);
+    font-size: 24px;
+    font-weight: 450;
+}
+.btn1 img{
+    border: 3px solid #1E171B;
+    border-radius: 40px;
+}
+.btn1:hover{
+    background: var(--mainText);
+    gap: 18px;
+}
