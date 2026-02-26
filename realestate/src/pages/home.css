@@ -14,3 +14,42 @@ body{
     margin: 0 auto;
     height: 3000px;
 }
+.hero{
+    display: flex;
+
+}
+ h1{
+    text-align: center;
+    color: var(--textGradient);
+    font-size: 128px;
+    font-weight: 800;
+line-height: 93%;
+    background:var(--textGradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    max-width: 1016px;
+    margin: 0 auto;
+}
+h1 span{
+    text-align: center;
+    font-family: "Playfair Display";
+    font-style: italic;
+    font-weight: 700;
+}
+section{
+    margin: 0 auto;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 100px auto;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 1700px;
+}

@@ -7,5 +7,4 @@ const Navitem1 = (props) => {
         <Link className='link' to={props.link}>{props.title}</Link>
     </li> );
 }
- 
 export default Navitem1;

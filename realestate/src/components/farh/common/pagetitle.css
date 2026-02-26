@@ -1,0 +1,13 @@
+h1{
+    line-height: 93%;
+    background:var(--textGradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+h1 span{
+    text-align: center;
+    font-family: "Playfair Display";
+    font-style: italic;
+    font-weight: 700;
+}

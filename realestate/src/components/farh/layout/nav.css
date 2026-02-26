@@ -8,6 +8,8 @@ header{
     gap: 10px;
     height: 69px;
     padding: 0 72px;
+    position: fixed;
+    top: 0;
 }
 ul{
     display: flex;
