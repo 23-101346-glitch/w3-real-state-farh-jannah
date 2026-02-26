@@ -36,8 +36,22 @@ h1 span{
 }
 h2{
     font-size: 64px;
-    font-size: 64px;
-    font-weight: 600;
+    font-weight: 700;
+}
+h3{
+    font-size: 36px;
+}
+h4{
+    font-size: 24px;
+}
+h5{
+    font-size: 22px;
+}
+h6{
+    font-size: 14px;
+}
+p{
+    font-size: 18px;
 }
 section{
     margin: 0 auto;

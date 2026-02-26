@@ -3,7 +3,7 @@ import './home.css'
 import Navbar from '../components/farh/layout/nav';
 
 
-import Stat from './herofloat';
+import Stat from './../components/farh/common/herofloat';
 import Button1 from '../components/farh/common/button';
 
 import heroimg1 from './../assets/heroimg02.png'
