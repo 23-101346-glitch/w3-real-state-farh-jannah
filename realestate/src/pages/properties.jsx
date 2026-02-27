@@ -2,6 +2,7 @@ import React from 'react';
 import Navbar from '../components/farh/layout/nav';
 
 import heroimg2 from './../assets/heroimg01.png'
+import Searchbar from '../components/farh/layout/searchbar';
 
 const Properties = () => {
     return ( <>
@@ -19,6 +20,7 @@ const Properties = () => {
                         <div></div>
                     </div>                    
                 </div>
+                <Searchbar />
             </section>
     </main>
     </> );
