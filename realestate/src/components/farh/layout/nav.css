@@ -83,11 +83,19 @@ gap: 22px;
     width: 100%;
 }
 .closed{
+    background: none;
     position: absolute;
     top: 20px;
     right: 20px;
     display: block;
     z-index: 99999999999999;
+}
+.hide {
+  display: none;
+}
+
+.show {
+  display: flex;
 }
 @media (max-width:900px) {
     nav{

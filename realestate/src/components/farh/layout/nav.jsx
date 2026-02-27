@@ -5,7 +5,24 @@ import Navitem1 from '../common/navitem';
 import Button1 from '../common/button';
 import burger from './../../../assets/burger.svg'
 import close from './../../../assets/close.svg'
+
+import { useState } from 'react';
+
+// FUNCTIONS
 const Navbar = () => {
+
+    const [isOpen, setIsOpen] = useState(false);
+
+    const openPopup = () => {
+        setIsOpen(true);
+    };
+
+    const closePopup = () => {
+        setIsOpen(false);
+    };
+
+
+// CODE
     return ( <>
     <header>
         <div className="logo">
@@ -22,19 +39,21 @@ const Navbar = () => {
         <Button1 style2="secondarySmall" cta="Log In" />
         <Button1 style2="primarySmall" cta="Start Exploring" />
 </div>
-<button className='burgermenu'><img src={burger} alt="" /></button>
+
+<button className='burgermenu' onClick={openPopup}> <img src={burger} alt="" /></button>
     </header>
-    <div className="popUp">
+    <div className={`popUp ${isOpen ? "show" : "hide"}`}>
 <div className="div">
     <ul>
         <Navitem1 link="/" title="Home" />
             <Navitem1 link="/properties" title="Properties" />
             <Navitem1 link="/details" title="Details" />
     </ul>
-<button className='burgermenu closed'><img src={close} alt="" /></button>
+<button className='close'  onClick={closePopup}><img src={close} alt="" /></button>
 
 </div>
     </div>
     </> );
 }
+
 export default Navbar;
