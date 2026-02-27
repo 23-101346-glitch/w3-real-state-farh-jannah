@@ -8,6 +8,7 @@ import b7 from '../assets/whhyicon1.svg'
 import b8 from "../assets/whychoose2.png"
 import b9 from "../assets/whychoose3.png"
 import sec3img from "../assets/s3img.png"
+import propertyimg1 from "./../assets/propertyimg.jpg"
 
 import Navbar from '../components/farh/layout/nav';
 import Stat from './../components/farh/common/herofloat';
@@ -16,6 +17,7 @@ import Whychoose from '../components/janna/common/whychoose';
 import Button1 from '../components/farh/common/button';
 import BodyTxt from '../components/farh/common/body';
 import Footer from '../components/janna/layout/footer';
+import Property from '../components/farh/common/property';
 
 const Home = () => {
     return ( <>
@@ -79,7 +81,8 @@ const Home = () => {
                     <SecHead style3='secHeading1' title='Featured Developments' sub1="Curated Selection" sub2="Explore handpicked residential and commercial projects across Egypt." />   
                 </div>
                 <div className='whychooseusdiv1'>
-                       
+                       <Property img={propertyimg1} location="Downtown" title="Palm Hills Residences" price="3,500,000" />
+
                     </div>
                 <Button1 className="heroBtn" style2="btn1"  cta="Start Exploring" icon={arrow1} />
 

@@ -44,6 +44,9 @@
     border: 1px solid var(--mainText);
     background: var(--mainBg);
 }
+.secondarySmall2{
+    font-size: 18px
+}
 .primarySmall img {
     width: auto;
 }
