@@ -9,11 +9,13 @@ const Navbar = () => {
         <div className="logo">
             <img src={logo} alt="" />
         </div>
-        <ul>
+       <nav>
+         <ul>
             <Navitem1 link="/" title="Home" />
             <Navitem1 link="/properties" title="Properties" />
             <Navitem1 link="/details" title="Details" />
         </ul>
+       </nav>
 <div className="btnFlex">
         <Button1 style2="secondarySmall" cta="Log In" />
         <Button1 style2="primarySmall" cta="Start Exploring" />

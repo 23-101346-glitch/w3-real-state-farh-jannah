@@ -26,7 +26,7 @@
 }
 @media (max-width: 900px){
     .stat1, .stat2{
-        z-index: 1;
+        z-index: 9;
         font-size: 18px;
         padding: 20px;
 

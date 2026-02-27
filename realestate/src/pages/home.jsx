@@ -42,26 +42,26 @@ const Home = () => {
                     <Stat num="87+" title="Original Sites" style1="stat1" />
                     <Stat num="25" title="Installations" style1="stat2" />
                     <div className="carousel-wrapper">
-        <div className="blurred_separator">
-        </div>
-        <div className=" blurred_separator2">
-        </div>
-        <div className="carousel" id="carousel">
-            <Logo logo={logo1} />
-            <Logo logo={logo2} />
-            <Logo logo={logo3} />
-            <Logo logo={logo4} />
-            <Logo logo={logo5} />
-            <Logo logo={logo6} />
-            <Logo logo={logo1} />
-            <Logo logo={logo2} />
-            <Logo logo={logo3} />
-            <Logo logo={logo4} />
-            <Logo logo={logo5} />
-            <Logo logo={logo6} />
-            <Logo logo={logo1} />
-        </div>
-    </div>
+                        <div className="blurred_separator">
+                        </div>
+                        <div className=" blurred_separator2">
+                        </div>
+                        <div className="carousel" id="carousel">
+                            <Logo logo={logo1} />
+                            <Logo logo={logo2} />
+                            <Logo logo={logo3} />
+                            <Logo logo={logo4} />
+                            <Logo logo={logo5} />
+                            <Logo logo={logo6} />
+                            <Logo logo={logo1} />
+                            <Logo logo={logo2} />
+                            <Logo logo={logo3} />
+                            <Logo logo={logo4} />
+                            <Logo logo={logo5} />
+                            <Logo logo={logo6} />
+                            <Logo logo={logo1} />
+                        </div>
+                    </div>
                 <Button1 className="heroBtn" style2="btn1"  cta="Start Exploring" icon={arrow1} />
                 </div>
                 

@@ -80,6 +80,7 @@ section{
 button{
     outline: none;
     border: none;
+    text-wrap:nowrap;
 }
 /* HERO */
 .heroimg1{
@@ -153,6 +154,7 @@ button{
 }
 .carousel{
     display: flex;
+    align-items: center;
     gap: 40px;
      animation: scrollRight 20s linear infinite;
 }

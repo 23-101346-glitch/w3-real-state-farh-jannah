@@ -24,14 +24,12 @@ ul {
 }
 nav{
     display: flex;
+    width: fill-available;
+    justify-content: center;
     align-items: center;
-    gap: 14px;
-    justify-content: space-between;
-    width: 100%;
-    text-wrap: nowrap;
 }
 .logo{
-    width: 289px;
+    width: 304.420px;
     display: flex;
 }
 .logo img{
@@ -41,4 +39,12 @@ nav{
     display: flex;
 align-items: center;
 gap: 22px;
+}
+@media (max-width:900px) {
+    nav{
+        display: none;
+    }
+    .btnFlex{
+    display: none;
+}
 }
