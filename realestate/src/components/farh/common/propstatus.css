@@ -1,0 +1,16 @@
+.status1, .status2{
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    border-radius: 22px;
+    padding: 6px 15px;
+    color: var(--mainBg);
+    font-size: 14px;
+    font-weight: 500;
+}
+.status2{
+    background-color: var(--accent);
+}
+.status1{
+    background: var(--grey, #D0C1D7);
+}
