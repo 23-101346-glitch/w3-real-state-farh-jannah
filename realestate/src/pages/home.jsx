@@ -82,7 +82,7 @@ const Home = () => {
                 </div>
                 <div className='whychooseusdiv1'>
                     {/* 1 */}
-                       <Property img={propertyimg1} location="Downtown" title="Palm Hills Residences" price="3,500,000" />
+                       <Property img={propertyimg1} location="Downtown" title="Palm Hills Residences" price="3,500,000" statustype="status1" statustxt="Ready" />
                     {/* 2 */}
                     <Property img={propertyimg1} location="Downtown" title="Palm Hills Residences" price="3,500,000" />
                     {/* 3 */}

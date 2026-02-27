@@ -3,10 +3,12 @@ import './property.css';
 import location from './../../../assets/locationicon.svg'
 
 import Button1 from './button';
+import Status from './propstatus';
 
 const Property = (props) => {
     return ( <>
     <div className="propertyCard">
+        <Status status={props.statustype} text={props.statustxt} />
         <img className='propertyimg' src={props.img} alt="" />
         <div className="propertyDeets">
             <div className="location">
