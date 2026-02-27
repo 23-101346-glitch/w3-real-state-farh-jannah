@@ -6,8 +6,7 @@ header{
     justify-content: space-between;
     align-items: center;
     gap: 10px;
-    height: 69px;
-    padding: 0 72px;
+    padding: 22px 72px;
     position: fixed;
     top: 0;
     z-index: 9999;
@@ -32,6 +31,15 @@ nav{
     width: 304.420px;
     display: flex;
 }
+.burgermenu{
+    background: none;
+    display: none;
+    width: 46px;
+
+}
+.burgermenu img{
+    width: 46px;
+}
 .logo img{
     width: 58px;
 }
@@ -40,11 +48,58 @@ nav{
 align-items: center;
 gap: 22px;
 }
+.popUp{
+    width: 100vw;
+    height: 100vh;
+    background: #02051461;
+    top:0px;
+    left: 0; 
+    z-index: 999999;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    position: fixed;
+}
+.popUp div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--mainBg);
+    width: 50vw;
+    min-width: 400px;
+    height: 100vh;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 9999999;
+}
+.popUp .link{
+    font-size: 22px;
+}
+.popUp ul{
+    flex-direction: column;
+    gap: 22px;
+    padding: 100px 15px;
+    box-sizing: border-box;
+    width: 100%;
+}
+.closed{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    display: block;
+    z-index: 99999999999999;
+}
 @media (max-width:900px) {
     nav{
         display: none;
     }
+    .burgermenu{
+        display: block;
+    }
     .btnFlex{
     display: none;
+}
+header{
+    padding: 22px 15px;
 }
 }
