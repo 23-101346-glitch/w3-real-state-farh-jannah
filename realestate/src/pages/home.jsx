@@ -13,6 +13,7 @@ import Whychoose from '../components/janna/common/whychoose';
 import b7 from '../assets/whhyicon1.svg'
 import b8 from "../assets/whychoose2.png"
 import b9 from "../assets/whychoose3.png"
+import Footer from '../components/janna/layout/footer';
 const Home = () => {
     return ( <>
         <Navbar />
@@ -53,6 +54,7 @@ const Home = () => {
                </div>
             </section>
         </main>
+        <Footer />
     </> );
 }
  
