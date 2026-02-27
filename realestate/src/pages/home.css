@@ -76,7 +76,6 @@ section{
     width: 100%;
     max-width: 1280px;
     padding: 0 15px;
-
 }
 button{
     outline: none;
@@ -155,6 +154,7 @@ button{
 .carousel{
     display: flex;
     gap: 40px;
+     animation: scrollRight 20s linear infinite;
 }
  .blurred_separator, .blurred_separator2{
     position: absolute;
@@ -163,13 +163,21 @@ button{
     filter: blur(10px);
     width: 10%;
     top: -30%;
-
+    z-index: 9;
 }
 .blurred_separator{
     left: -2%;
 }
 .blurred_separator2{
     right: -2%;
+}
+@keyframes scrollRight {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
 }
 @media (max-width: 900px){
  h1{

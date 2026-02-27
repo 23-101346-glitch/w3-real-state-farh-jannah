@@ -59,6 +59,7 @@ const Home = () => {
             <Logo logo={logo4} />
             <Logo logo={logo5} />
             <Logo logo={logo6} />
+            <Logo logo={logo1} />
         </div>
     </div>
                 <Button1 className="heroBtn" style2="btn1"  cta="Start Exploring" icon={arrow1} />
