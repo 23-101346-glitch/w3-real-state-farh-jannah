@@ -12,7 +12,6 @@ body{
     background-color: var(--mainBg);
     width: 100%;
     margin: 0 auto;
-    height: 3000px;
 }
 
  h1{
@@ -68,6 +67,8 @@ section{
     align-items: center;
     width: 100%;
     max-width: 1280px;
+    padding: 0 15px;
+
 }
 button{
     outline: none;
@@ -79,6 +80,21 @@ button{
     position: relative;
     bottom: 80px;
     width: 100%;
+    height: auto;
+    position: relative;
+}
+.heroimg1 img{
+    width: 100%;
+    height: auto;
+}
+.heroimg1 div{
+    width: 110%;
+    background-color: var(--mainBg);
+    z-index: 2;
+    filter: blur(8px);
+    bottom: -20px;
+    height: 60px;
+    position: absolute;
 }
 .hero{
     display: flex;
@@ -99,4 +115,63 @@ button{
     justify-content: space-between;
     align-items: stretch;
     flex-wrap: wrap;
+    padding: 0 15px;
+}
+@media (max-width: 900px){
+ h1{
+    max-width: unset;
+    font-size: 84px;
+ }
+h2{
+    font-size: 44px;
+}
+h3{
+    font-size: 30px;
+}
+h4{
+    font-size: 22px;
+}
+h5{
+    font-size: 22px;
+}
+h6{
+    font-size: 14px;
+}
+p{
+    font-size: 18px;
+}
+.heroimg1{
+    max-width: 520px;
+    position: relative;
+    bottom: 30px;
+    width: 100%;
+}
+}
+@media (max-width: 700px){
+     h1{
+    max-width: unset;
+    font-size: 54px;
+ }
+h2{
+    font-size: 38px;
+}
+h3{
+    font-size: 30px;
+}
+h4{
+    font-size: 22px;
+}
+h5{
+    font-size: 20px;
+}
+h6{
+    font-size: 14px;
+}
+p{
+    font-size: 16px;
+}
+.heroimg1{
+    max-width: 80%;
+    bottom: 30px;
+}
 }

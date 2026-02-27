@@ -23,8 +23,10 @@ const Home = () => {
                     <h1>
                 Your new <span>home</span> is with us.
             </h1>
-                <img className='heroimg1' src={heroimg1} alt="" />
-                    <Stat num="87+" title="Original Sites" style1="stat1" />
+<div className="heroimg1">
+                <img  src={heroimg1} alt="" />
+                <div></div>
+    </div>                    <Stat num="87+" title="Original Sites" style1="stat1" />
                     <Stat num="25" title="Installations" style1="stat2" />
                 <Button1 className="heroBtn" style2="btn1"  cta="Start Exploring" icon={arrow1} />
                 </div>

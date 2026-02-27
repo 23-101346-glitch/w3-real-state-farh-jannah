@@ -16,3 +16,6 @@
 .sub1{
     color: var(--accent);
 }
+.secHeading2 h5, h2{
+    text-align: left;
+}

@@ -21,8 +21,8 @@
 .primarySmall{
     padding: 8px 17px;
     border-radius: 31.5px;
-    background: var(--accent, #EC994B);
-    color: var(--mainBg, #1E171C);
+    background: var(--accent);
+    color: var(--mainBg);
     font-size: 18px;
     font-style: normal;
     font-weight: 465;
@@ -30,13 +30,33 @@
 }
 .secondarySmall{
     display: flex;
-padding: 8px 22px;
-justify-content: center;
-align-items: center;
-color: var(--mainText, #EAEAEA);
-font-size: 20px;
-font-weight: 400;
-border-radius: 39px;
-border: 1px solid var(--mainText, #EAEAEA);
-background: var(--mainBg, #1E171C);
+    padding: 8px 22px;
+    justify-content: center;
+    align-items: center;
+    color: var(--mainText);
+    font-size: 20px;
+    font-weight: 400;
+    border-radius: 39px;
+    border: 1px solid var(--mainText);
+    background: var(--mainBg);
+}
+@media (max-width: 900px){
+    .btn1{
+    padding: 15px 22px;
+    font-size: 20px;
+}
+.btn1 img{
+    border: 2px solid #1E171B;
+    width: 28px;
+}
+}
+@media (max-width: 700px){
+    .btn1{
+    padding: 15px 22px;
+    font-size: 16px;
+}
+.btn1 img{
+    border: 1px solid #1E171B;
+    width: 20px;
+}
 }

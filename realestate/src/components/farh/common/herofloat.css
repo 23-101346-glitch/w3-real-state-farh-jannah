@@ -24,3 +24,19 @@
     right: 4vw;
     top: 50%;
 }
+@media (max-width: 900px){
+    .stat1, .stat2{
+        z-index: 1;
+        font-size: 18px;
+        padding: 20px;
+
+    }
+}
+@media (max-width: 700px){
+.stat1, .stat2{
+        font-size: 12px;
+        padding: 12px;
+        gap: 0;
+
+    }
+}
