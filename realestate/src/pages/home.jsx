@@ -14,6 +14,7 @@ import b7 from '../assets/whhyicon1.svg'
 import b8 from "../assets/whychoose2.png"
 import b9 from "../assets/whychoose3.png"
 import Footer from '../components/janna/layout/footer';
+import BodyTxt from '../components/farh/common/body';
 const Home = () => {
     return ( <>
         <Navbar />
@@ -31,6 +32,7 @@ const Home = () => {
                 <Button1 className="heroBtn" style2="btn1"  cta="Start Exploring" icon={arrow1} />
                 </div>
             </section>
+            {/* 2 */}
             <section>
                <div className='whychooseussec'>
                  <div className="container">
@@ -54,6 +56,18 @@ const Home = () => {
                         />
                     </div>
                </div>
+            </section>
+            {/* 3 */}
+            <section>
+               <div className="container homeSec3">
+                   <div className="left">
+                     <SecHead style3='secHeading2' title='Why choose us?' sub1="The real deal." sub2="Explore handpicked residential and commercial projects across Egypt." />  
+                    <BodyTxt text="We specialize in connecting investors and homeowners with high-value properties that combine architectural integrity, strategic location, and long-term growth potential." /> 
+                    <BodyTxt text="With over a decade of experience in Egypt's real estate market, we've helped thousands of clients find their dream homes and make smart investment decisions." /> 
+        <Button1 style2="primarySmall" cta="Start Exploring" />
+
+                   </div>
+                </div>
             </section>
         </main>
         <Footer />

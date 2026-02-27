@@ -1,4 +1,5 @@
 import React from 'react';
+import './body.css'
 const BodyTxt = (props) => {
     return ( <>
      <p>
@@ -6,5 +7,5 @@ const BodyTxt = (props) => {
     </p>
     </> );
 }
- 
+
 export default BodyTxt;

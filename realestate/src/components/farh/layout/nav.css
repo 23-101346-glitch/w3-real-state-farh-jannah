@@ -10,10 +10,13 @@ header{
     padding: 0 72px;
     position: fixed;
     top: 0;
+    z-index: 9999;
 }
-ul{
+ul {
     display: flex;
-    width: 358px;
+    max-width: 358px;
+    gap: 12px;
+    width: 100%;
     justify-content: space-between;
     align-items: center;
     flex-shrink: 0;
