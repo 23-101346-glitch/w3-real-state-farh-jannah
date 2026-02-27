@@ -19,12 +19,12 @@ const Properties = () => {
     <main>
 {/* 1 */}
  <section>
-                <div className="container hero">
-                    <h1>
+                <div className="container hero ">
+                    <h1 className='fadeIn'>
                 Find your new <span>home</span> here.
             </h1>
                     <div className="heroimg1 heroimg2">
-                        <img  src={heroimg2} alt="" />
+                        <img className='floatIn'  src={heroimg2} alt="" />
                         <div></div>
                     </div>                    
                 </div>
@@ -34,60 +34,60 @@ const Properties = () => {
                 <div className="container">
                     <div className='whychooseusdiv1'>
                     {/* 1 */}
-<Property 
-  img={propertyimg1} 
-  location="New Cairo" 
-  title="Palm Hills New Cairo" 
-  price="3,500,000" 
-  statustype="status1" 
-  statustxt="Ready to Move" 
-/>
+                    <Property 
+                    img={propertyimg1} 
+                    location="New Cairo" 
+                    title="Palm Hills New Cairo" 
+                    price="3,500,000" 
+                    statustype="status1" 
+                    statustxt="Ready to Move" 
+                    />
 
-{/* 2 */}
-<Property 
-  img={propertyimg2} 
-  location="Sheikh Zayed" 
-  title="Zed West Residence" 
-  price="4,200,000" 
-  statustype="status2" 
-  statustxt="Under Construction" 
-/>
+                    {/* 2 */}
+                    <Property 
+                    img={propertyimg2} 
+                    location="Sheikh Zayed" 
+                    title="Zed West Residence" 
+                    price="4,200,000" 
+                    statustype="status2" 
+                    statustxt="Under Construction" 
+                    />
 
-{/* 3 */}
-<Property 
-  img={propertyimg3} 
-  location="6th of October" 
-  title="Mountain View iCity" 
-  price="2,850,000" 
-/>
+                    {/* 3 */}
+                    <Property 
+                    img={propertyimg3} 
+                    location="6th of October" 
+                    title="Mountain View iCity" 
+                    price="2,850,000" 
+                    />
 
-{/* 4 */}
-<Property 
-  img={propertyimg4} 
-  location="New Administrative Capital" 
-  title="Il Bosco City" 
-  price="5,100,000" 
-  statustype="status2" 
-  statustxt="Limited Units" 
-/>
+                    {/* 4 */}
+                    <Property 
+                    img={propertyimg4} 
+                    location="New Administrative Capital" 
+                    title="Il Bosco City" 
+                    price="5,100,000" 
+                    statustype="status2" 
+                    statustxt="Limited Units" 
+                    />
 
-{/* 5 */}
-<Property 
-  img={propertyimg5} 
-  location="North Coast" 
-  title="Hacienda Bay" 
-  price="6,750,000" 
-  statustype="status1" 
-  statustxt="Ready" 
-/>
+                    {/* 5 */}
+                    <Property 
+                    img={propertyimg5} 
+                    location="North Coast" 
+                    title="Hacienda Bay" 
+                    price="6,750,000" 
+                    statustype="status1" 
+                    statustxt="Ready" 
+                    />
 
-{/* 6 */}
-<Property 
-  img={propertyimg6} 
-  location="Ain Sokhna" 
-  title="La Vista Gardens" 
-  price="3,150,000" 
-/>
+                    {/* 6 */}
+                    <Property 
+                    img={propertyimg6} 
+                    location="Ain Sokhna" 
+                    title="La Vista Gardens" 
+                    price="3,150,000" 
+                    />
                     </div>
                     <Swipe swipe="swipediv swipediv2" />
                 </div>

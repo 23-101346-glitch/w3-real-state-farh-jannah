@@ -15,8 +15,8 @@ const Details = () => {
 
      <Navbar />
      <main>
-        <section className='s1product'>
-            <div className='pdiv1'>
+        <section className='s1product '>
+            <div className='pdiv1 floatIn'>
                 <Swipe swipe="swipediv" />
                 <h2 className='bname'>The Larkin at The Oaks</h2>
                 <div className='pricedivv'>

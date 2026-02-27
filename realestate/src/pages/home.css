@@ -176,22 +176,16 @@ button{
 .blurred_separator2{
     right: -2%;
 }
-@keyframes scrollRight {
-  0% {
-    transform: translateX(-50%);
-  }
-  100% {
-    transform: translateX(0%);
-  }
+::-webkit-scrollbar {
+  width: 5px;
 }
-.floatIn{
-  animation: float-in 3s ease-in-out ;
+::-webkit-scrollbar-track {
+background: var(--mainBg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--accent);
 }
 
-@keyframes float-in {
-  0%   { transform: translateY(-40px) }
-  100%  { transform: translateY(0) }
-}
 @media (max-width: 900px){
  h1{
     max-width: unset;

@@ -1,6 +1,6 @@
 import React from 'react';
 import './home.css'
-
+import './../animations.css'
 
 import heroimg1 from './../assets/heroimg02.png'
 import arrow1 from './../assets/arrow.svg'
@@ -35,10 +35,10 @@ const Home = () => {
         <main>
             <section>
                 <div className="container hero">
-                    <h1>
+                    <h1 className='fadeIn'>
                 Your new <span>home</span> is with us.
             </h1>
-                    <div className="heroimg1">
+                    <div className="heroimg1 floatIn">
                         <img  src={heroimg1} alt="" />
                         <div></div>
                     </div>                    
@@ -112,34 +112,33 @@ const Home = () => {
                  <div className="container ">
                     <SecHead style3='secHeading1' title='Featured Developments' sub1="Curated Selection" sub2="Explore handpicked residential and commercial projects across Egypt." />   
                 </div>
-                <div className='whychooseusdiv1'>
+                <div className='whychooseusdiv1 moveIn scrollAnimate'>
                     {/* 1 */}
-<Property 
-  img={propertyimg1} 
-  location="New Cairo" 
-  title="Palm Hills New Cairo" 
-  price="3,500,000" 
-  statustype="status1" 
-  statustxt="Ready to Move" 
-/>
+                        <Property
+                        img={propertyimg1} 
+                        location="New Cairo" 
+                        title="Palm Hills New Cairo" 
+                        price="3,500,000" 
+                        statustype="status1" 
+                        statustxt="Ready to Move" 
+                        />
+                        {/* 2 */}
+                        <Property 
+                        img={propertyimg2} 
+                        location="Sheikh Zayed" 
+                        title="Zed West Residence" 
+                        price="4,200,000" 
+                        statustype="status2" 
+                        statustxt="Under Construction" 
+                        />
 
-{/* 2 */}
-<Property 
-  img={propertyimg2} 
-  location="Sheikh Zayed" 
-  title="Zed West Residence" 
-  price="4,200,000" 
-  statustype="status2" 
-  statustxt="Under Construction" 
-/>
-
-{/* 3 */}
-<Property 
-  img={propertyimg3} 
-  location="6th of October" 
-  title="Mountain View iCity" 
-  price="2,850,000" 
-/>
+                        {/* 3 */}
+                        <Property 
+                        img={propertyimg3} 
+                        location="6th of October" 
+                        title="Mountain View iCity" 
+                        price="2,850,000" 
+                        />
                     </div>
                     <Button1 className="heroBtn" style2="btn1"  cta="Start Exploring" icon={arrow1} />
 
