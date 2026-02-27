@@ -10,5 +10,14 @@
     z-index: 99;
     position: relative;
     bottom: 30px;
+    flex-direction: row;
     margin: 0 15px;
+    width: 90%;
+    max-width: 850px;
+    flex-wrap: wrap;
+}
+.inputs{
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
 }

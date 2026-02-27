@@ -1,0 +1,37 @@
+.input{
+    display: flex;
+    padding: 12px 44px;
+    width: 175px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    background: var(--mainText, #EAEAEA);
+    flex-direction: column;
+    color: #000;
+    border-radius: 50px;
+    box-sizing: border-box;
+    border: 3px solid var(--mainText);
+
+}
+label{
+    display: flex;
+    flex-direction: row;
+    color: var(--mainBg);
+font-size: 14px;
+font-style: normal;
+font-weight: 800;
+line-height: normal;
+}
+.input:active{
+    border: 3px solid var(--accent);
+}
+input{
+    background: none;
+    outline: transparent;
+    border: none;
+    font-size: 20px;
+    width: 100%;
+    color: #000;
+    font-weight: 700;
+    text-align: left;
+}
