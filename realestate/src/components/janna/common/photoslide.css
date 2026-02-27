@@ -1,0 +1,11 @@
+.photoselected{
+    height: 97.766px;
+    width: 180.26px;
+}
+.photoss{
+    height: 93.111px;
+    flex-shrink: 0;
+    align-self: stretch;
+    width: 171.87px;
+    border-radius: 9px;
+}

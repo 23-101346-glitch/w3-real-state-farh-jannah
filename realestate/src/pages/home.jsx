@@ -9,7 +9,10 @@ import Button1 from '../components/farh/common/button';
 import heroimg1 from './../assets/heroimg02.png'
 import arrow1 from './../assets/arrow.svg'
 import SecHead from '../components/farh/layout/secHeading';
-
+import Whychoose from '../components/janna/common/whychoose';
+import b7 from '../assets/whhyicon1.svg'
+import b8 from "../assets/whychoose2.png"
+import b9 from "../assets/whychoose3.png"
 const Home = () => {
     return ( <>
         <Navbar />
@@ -26,9 +29,28 @@ const Home = () => {
                 </div>
             </section>
             <section>
-                <div className="container">
-                    <SecHead style3='secHeading1' title='Why choose us?' sub1="The real deal." sub2="Explore handpicked residential and commercial projects across Egypt." />
+               <div className='whychooseussec'>
+                 <div className="container">
+                    <SecHead style3='secHeading1' title='Why choose us?' sub1="The real deal." sub2="Explore handpicked residential and commercial projects across Egypt." />   
                 </div>
+                <div className='whychooseusdiv1'>
+                        <Whychoose 
+                        whyicon ={b7}
+                        whytitle="Excellence"
+                        whyp="We are committed to delivering unmatched craftsmanship and precision in every project we undertake."
+                        />
+                         <Whychoose 
+                        whyicon ={b8}
+                        whytitle="Personalization"
+                        whyp="We are committed to delivering unmatched craftsmanship and precision in every project we undertake."
+                        />
+                         <Whychoose 
+                        whyicon ={b9}
+                        whytitle="Sustainability"
+                        whyp="We are committed to delivering unmatched craftsmanship and precision in every project we undertake."
+                        />
+                    </div>
+               </div>
             </section>
         </main>
     </> );

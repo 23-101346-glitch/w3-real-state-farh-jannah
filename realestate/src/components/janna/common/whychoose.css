@@ -1,0 +1,57 @@
+.whychooseusdiv {
+    flex: 1 1 300px;
+    max-width: 345px;
+    min-height: 381px;
+    padding: clamp(16px, 3vw, 22px) 0;
+    gap: clamp(12px, 2vw, 17px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 22px;
+    border: 0.5px solid var(--accent, #EC994B);
+    background: rgba(79, 71, 71, 0.04);
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease;
+}
+
+.whyicon {
+    width: clamp(72px, 12vw, 128px);
+    height: clamp(72px, 12vw, 128px);
+}
+
+.whytitle {
+    font-family: 'Sora';
+    font-size: clamp(22px, 4vw, 36px);
+    font-weight: 400;
+    text-align: center;
+    line-height: 1;
+
+    background: linear-gradient(0deg, #F1EEE9 0%, #F1EEE9 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.whyp {
+    font-family: 'Sora';
+    font-size: clamp(14px, 2.5vw, 16px);
+    text-align: center;
+    color: #F1EEE9;
+    max-width: 90%;
+}
+
+@media (max-width: 768px) {
+    .whychooseusdiv1 {
+        justify-content: center;
+    }
+
+    .whychooseusdiv {
+        max-width: 80%%;
+       
+    }
+}
+
+.whychooseusdiv:hover {
+    transform: translateY(-6px);
+}
