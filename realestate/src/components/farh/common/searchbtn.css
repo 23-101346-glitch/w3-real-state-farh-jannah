@@ -1,6 +1,9 @@
+.btnCont{
+max-width: 174px;
+}
 .searchbtn{
     border-radius: 50px;
-    background: var(--accent, #EC994B);
+    background: var(--accent);
     display: flex;
     height: 74px;
     padding: 12px 44px;
@@ -9,8 +12,13 @@
     color: var(--mainBg);
     font-size: 16px;
     font-weight: 600;
+    transition: 0.2s ease-in-out;
 }
 .searchbtn img{
     width: 20px;
     height: auto;
+}
+.searchbtn:hover{
+    background-color: var(--mainText);
+    gap: 12px;
 }
