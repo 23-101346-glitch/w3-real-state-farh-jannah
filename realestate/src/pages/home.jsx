@@ -1,20 +1,22 @@
 import React from 'react';
 import './home.css'
-import Navbar from '../components/farh/layout/nav';
 
-
-import Stat from './../components/farh/common/herofloat';
-import Button1 from '../components/farh/common/button';
 
 import heroimg1 from './../assets/heroimg02.png'
 import arrow1 from './../assets/arrow.svg'
-import SecHead from '../components/farh/layout/secHeading';
-import Whychoose from '../components/janna/common/whychoose';
 import b7 from '../assets/whhyicon1.svg'
 import b8 from "../assets/whychoose2.png"
 import b9 from "../assets/whychoose3.png"
-import Footer from '../components/janna/layout/footer';
+import sec3img from "../assets/s3img.png"
+
+import Navbar from '../components/farh/layout/nav';
+import Stat from './../components/farh/common/herofloat';
+import SecHead from '../components/farh/layout/secHeading';
+import Whychoose from '../components/janna/common/whychoose';
+import Button1 from '../components/farh/common/button';
 import BodyTxt from '../components/farh/common/body';
+import Footer from '../components/janna/layout/footer';
+
 const Home = () => {
     return ( <>
         <Navbar />
@@ -24,10 +26,11 @@ const Home = () => {
                     <h1>
                 Your new <span>home</span> is with us.
             </h1>
-<div className="heroimg1">
-                <img  src={heroimg1} alt="" />
-                <div></div>
-    </div>                    <Stat num="87+" title="Original Sites" style1="stat1" />
+                    <div className="heroimg1">
+                        <img  src={heroimg1} alt="" />
+                        <div></div>
+                    </div>                    
+                    <Stat num="87+" title="Original Sites" style1="stat1" />
                     <Stat num="25" title="Installations" style1="stat2" />
                 <Button1 className="heroBtn" style2="btn1"  cta="Start Exploring" icon={arrow1} />
                 </div>
@@ -61,13 +64,26 @@ const Home = () => {
             <section>
                <div className="container homeSec3">
                    <div className="left">
-                     <SecHead style3='secHeading2' title='Why choose us?' sub1="The real deal." sub2="Explore handpicked residential and commercial projects across Egypt." />  
+                     <SecHead style3='secHeading2' title='Designed for Elevated Living.' sub1="About us" sub2="Make your life easier with Egyrealty" />  
                     <BodyTxt text="We specialize in connecting investors and homeowners with high-value properties that combine architectural integrity, strategic location, and long-term growth potential." /> 
                     <BodyTxt text="With over a decade of experience in Egypt's real estate market, we've helped thousands of clients find their dream homes and make smart investment decisions." /> 
-        <Button1 style2="primarySmall" cta="Start Exploring" />
-
+        <Button1 icon={arrow1} style2="primarySmall" cta="Start Exploring" />
                    </div>
+                   <img className='sec3img' src={sec3img} alt="" />
                 </div>
+            </section>
+            {/* 4 */}
+             <section>
+               <div className='whychooseussec'>
+                 <div className="container">
+                    <SecHead style3='secHeading1' title='Featured Developments' sub1="Curated Selection" sub2="Explore handpicked residential and commercial projects across Egypt." />   
+                </div>
+                <div className='whychooseusdiv1'>
+                       
+                    </div>
+                <Button1 className="heroBtn" style2="btn1"  cta="Start Exploring" icon={arrow1} />
+
+               </div>
             </section>
         </main>
         <Footer />

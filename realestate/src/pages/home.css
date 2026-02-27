@@ -8,6 +8,9 @@
     font-family: Sora;
     box-sizing: border-box;
 }
+button{
+    width: fit-content;
+}
 body{
     background-color: var(--mainBg);
     width: 100%;
@@ -118,6 +121,21 @@ button{
  .homeSec3{
     display: flex;
     width: 100%;
+    flex-direction: row;
+ }
+ .homeSec3 .left{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+ }
+.left p{
+    margin-bottom: 8px;
+ }
+ .left button{
+    margin-top: 12px;
+ }
+ .sec3img{
+    width: 50%;
  }
 @media (max-width: 900px){
  h1{
@@ -148,6 +166,15 @@ p{
     bottom: 30px;
     width: 100%;
 }
+ .homeSec3{
+    flex-direction: row;
+ }
+ .homeSec3 .left{
+    width: 50%;
+ }
+ .sec3img{
+    width: 50%;
+ }
 }
 @media (max-width: 700px){
      h1{
@@ -175,5 +202,17 @@ p{
 .heroimg1{
     max-width: 80%;
     bottom: 30px;
+}
+ .homeSec3{
+    flex-direction: column-reverse;
+ }
+ .homeSec3 .left{
+    width: 100%;
+ }
+ .sec3img{
+    width: 80%;
+ }
+ section {
+    margin: 100px auto 100px auto;
 }
 }
