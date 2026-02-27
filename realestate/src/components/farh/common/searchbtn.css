@@ -1,0 +1,16 @@
+.searchbtn{
+    border-radius: 50px;
+    background: var(--accent, #EC994B);
+    display: flex;
+    height: 74px;
+    padding: 12px 44px;
+    align-items: center;
+    gap: 10px;
+    color: var(--mainBg);
+    font-size: 16px;
+    font-weight: 600;
+}
+.searchbtn img{
+    width: 20px;
+    height: auto;
+}
