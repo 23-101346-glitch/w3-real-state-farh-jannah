@@ -21,12 +21,10 @@
 }
 
 .whytitle {
-    font-family: 'Sora';
     font-size: clamp(22px, 4vw, 36px);
     font-weight: 400;
     text-align: center;
     line-height: 1;
-
     background: linear-gradient(0deg, #F1EEE9 0%, #F1EEE9 100%);
     background-clip: text;
     -webkit-background-clip: text;
@@ -34,7 +32,6 @@
 }
 
 .whyp {
-    font-family: 'Sora';
     font-size: clamp(14px, 2.5vw, 16px);
     text-align: center;
     color: #F1EEE9;

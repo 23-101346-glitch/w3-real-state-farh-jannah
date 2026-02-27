@@ -9,6 +9,9 @@
     border-radius: 22px;
     position: relative;
 }
+.propertyCard:hover {
+    transform: translateY(-6px);
+}
 .propertyimg{
     width: 100%;
     height: 320px;
