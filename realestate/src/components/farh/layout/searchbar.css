@@ -11,10 +11,10 @@
     position: relative;
     bottom: 30px;
     flex-direction: row;
-    margin: 0 15px;
     width: 90%;
     max-width: 850px;
     flex-wrap: wrap;
+    gap: 22px;
 }
 .inputs{
     display: flex;

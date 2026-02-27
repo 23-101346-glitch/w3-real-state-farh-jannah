@@ -184,6 +184,14 @@ button{
     transform: translateX(0%);
   }
 }
+.floatIn{
+  animation: float-in 3s ease-in-out ;
+}
+
+@keyframes float-in {
+  0%   { transform: translateY(-40px) }
+  100%  { transform: translateY(0) }
+}
 @media (max-width: 900px){
  h1{
     max-width: unset;

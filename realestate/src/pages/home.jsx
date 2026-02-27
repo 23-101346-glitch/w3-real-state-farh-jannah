@@ -8,7 +8,10 @@ import b7 from '../assets/whhyicon1.svg'
 import b8 from "../assets/whychoose2.png"
 import b9 from "../assets/whychoose3.png"
 import sec3img from "../assets/s3img.png"
-import propertyimg1 from "./../assets/propertyimg.jpg"
+import propertyimg1 from "./../assets/cardimg01.jpg"
+import propertyimg2 from "./../assets/cardimg02.jpg"
+import propertyimg3 from "./../assets/cardimg03.jpg"
+
 import logo1 from "./../assets/sliderimg01.png"
 import logo2 from "./../assets/sliderimg02.png"
 import logo3 from "./../assets/sliderimg03.png"
@@ -111,11 +114,32 @@ const Home = () => {
                 </div>
                 <div className='whychooseusdiv1'>
                     {/* 1 */}
-                       <Property img={propertyimg1} location="Downtown" title="Palm Hills Residences" price="3,500,000" statustype="status1" statustxt="Ready" />
-                    {/* 2 */}
-                    <Property img={propertyimg1} location="Downtown" title="Palm Hills Residences" price="3,500,000" />
-                    {/* 3 */}
-                    <Property img={propertyimg1} location="Downtown" title="Palm Hills Residences" price="3,500,000" />
+<Property 
+  img={propertyimg1} 
+  location="New Cairo" 
+  title="Palm Hills New Cairo" 
+  price="3,500,000" 
+  statustype="status1" 
+  statustxt="Ready to Move" 
+/>
+
+{/* 2 */}
+<Property 
+  img={propertyimg2} 
+  location="Sheikh Zayed" 
+  title="Zed West Residence" 
+  price="4,200,000" 
+  statustype="status2" 
+  statustxt="Under Construction" 
+/>
+
+{/* 3 */}
+<Property 
+  img={propertyimg3} 
+  location="6th of October" 
+  title="Mountain View iCity" 
+  price="2,850,000" 
+/>
                     </div>
                     <Button1 className="heroBtn" style2="btn1"  cta="Start Exploring" icon={arrow1} />
 

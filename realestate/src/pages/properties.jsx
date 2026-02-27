@@ -4,7 +4,13 @@ import Property from '../components/farh/common/property';
 
 import heroimg2 from './../assets/heroimg01.png'
 import Searchbar from '../components/farh/layout/searchbar';
-import propertyimg1 from "./../assets/propertyimg.jpg"
+import propertyimg1 from "./../assets/cardimg01.jpg"
+import propertyimg2 from "./../assets/cardimg02.jpg"
+import propertyimg3 from "./../assets/cardimg03.jpg"
+import propertyimg4 from "./../assets/cardimg04.jpg"
+import propertyimg5 from "./../assets/cardimg05.jpg"
+import propertyimg6 from "./../assets/cardimg06.jpg"
+import Swipe from '../components/janna/common/swipe';
 
 const Properties = () => {
     return ( <>
@@ -28,18 +34,62 @@ const Properties = () => {
                 <div className="container">
                     <div className='whychooseusdiv1'>
                     {/* 1 */}
-                       <Property img={propertyimg1} location="Downtown" title="Palm Hills Residences" price="3,500,000" statustype="status1" statustxt="Ready" />
-                    {/* 2 */}
-                    <Property img={propertyimg1} location="Downtown" title="Palm Hills Residences" price="3,500,000" />
-                    {/* 3 */}
-                    <Property img={propertyimg1} location="Downtown" title="Palm Hills Residences" price="3,500,000" />
-                    {/* 4 */}
-                    <Property img={propertyimg1} location="Downtown" title="Palm Hills Residences" price="3,500,000" />
-                    {/* 5 */}
-                    <Property img={propertyimg1} location="Downtown" title="Palm Hills Residences" price="3,500,000" />
-                    {/* 6 */}
-                    <Property img={propertyimg1} location="Downtown" title="Palm Hills Residences" price="3,500,000" />
+<Property 
+  img={propertyimg1} 
+  location="New Cairo" 
+  title="Palm Hills New Cairo" 
+  price="3,500,000" 
+  statustype="status1" 
+  statustxt="Ready to Move" 
+/>
+
+{/* 2 */}
+<Property 
+  img={propertyimg2} 
+  location="Sheikh Zayed" 
+  title="Zed West Residence" 
+  price="4,200,000" 
+  statustype="status2" 
+  statustxt="Under Construction" 
+/>
+
+{/* 3 */}
+<Property 
+  img={propertyimg3} 
+  location="6th of October" 
+  title="Mountain View iCity" 
+  price="2,850,000" 
+/>
+
+{/* 4 */}
+<Property 
+  img={propertyimg4} 
+  location="New Administrative Capital" 
+  title="Il Bosco City" 
+  price="5,100,000" 
+  statustype="status2" 
+  statustxt="Limited Units" 
+/>
+
+{/* 5 */}
+<Property 
+  img={propertyimg5} 
+  location="North Coast" 
+  title="Hacienda Bay" 
+  price="6,750,000" 
+  statustype="status1" 
+  statustxt="Ready" 
+/>
+
+{/* 6 */}
+<Property 
+  img={propertyimg6} 
+  location="Ain Sokhna" 
+  title="La Vista Gardens" 
+  price="3,150,000" 
+/>
                     </div>
+                    <Swipe swipe="swipediv swipediv2" />
                 </div>
             </section>
     </main>

@@ -17,7 +17,7 @@ const Details = () => {
      <main>
         <section className='s1product'>
             <div className='pdiv1'>
-                <Swipe />
+                <Swipe swipe="swipediv" />
                 <h2 className='bname'>The Larkin at The Oaks</h2>
                 <div className='pricedivv'>
                     <h2 className='pricetext'>price</h2>
