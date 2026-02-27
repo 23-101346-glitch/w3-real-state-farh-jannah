@@ -36,6 +36,21 @@ const Home = () => {
                     <Stat num="25" title="Installations" style1="stat2" />
                 <Button1 className="heroBtn" style2="btn1"  cta="Start Exploring" icon={arrow1} />
                 </div>
+                <div className="carousel-wrapper">
+        <div className="blurred_separator blurred_separator2">
+        </div>
+        <div className="blurred_separator blurred_separator2">
+        </div>
+        <div className="carousel" id="carousel">
+<img src={logo1} alt="" />
+<img src={logo2} alt="" />
+<img src={logo3} alt="" />
+<img src={logo4} alt="" />
+<img src={logo5} alt="" />
+<img src={logo6} alt="" />
+
+        </div>
+    </div>
             </section>
             {/* 2 */}
             <section>
@@ -77,7 +92,7 @@ const Home = () => {
             {/* 4 */}
              <section>
                <div className='whychooseussec'>
-                 <div className="container">
+                 <div className="container ">
                     <SecHead style3='secHeading1' title='Featured Developments' sub1="Curated Selection" sub2="Explore handpicked residential and commercial projects across Egypt." />   
                 </div>
                 <div className='whychooseusdiv1'>

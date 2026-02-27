@@ -111,6 +111,10 @@ button{
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    align-items: center;
+}
+.whychooseussec .btn1{
+    margin-top: 40px;
 }
 .whychooseusdiv1 {
     display: flex;
@@ -140,6 +144,30 @@ button{
  .sec3img{
     width: 50%;
  }
+ .carousel-wrapper  {
+    overflow: hidden;
+    position: relative;
+    width: 100vw;
+    height: 40px;
+}
+.blurred_separator, .blurred_separator2{
+position: absolute;
+background: var(--mainBg);
+    height: 112%;
+    height: 112%;
+
+}
+ .carousel-wrapper .blurred_separator{
+    left: -2%;
+    top: -6%;
+}
+.carousel-wrapper .blurred_separator2
+{
+    width: 10%;
+    left: -2%;
+    top: -6%;
+    background: var(--mainBg)
+}
 @media (max-width: 900px){
  h1{
     max-width: unset;
