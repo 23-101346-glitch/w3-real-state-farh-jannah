@@ -1,9 +1,12 @@
-.link{
+#link{
     text-decoration: none;
     position: relative;
     padding: 10px 0;
 }
-.link:hover{
+#link:hover{
     color: var(--accent);
     bottom: 3px;
+}
+.active1, .active2, .active3{
+    opacity: 0.5;
 }

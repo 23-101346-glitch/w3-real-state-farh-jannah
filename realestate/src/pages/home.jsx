@@ -28,7 +28,7 @@ import Logo from '../components/farh/common/crouselLogo';
 
 const Home = () => {
     return ( <>
-        <Navbar />
+        <Navbar/>
         <main>
             <section>
                 <div className="container hero">
@@ -66,7 +66,6 @@ const Home = () => {
                 </div>
                 
             </section>
-            
             {/* 2 */}
             <section>
                <div className='whychooseussec'>

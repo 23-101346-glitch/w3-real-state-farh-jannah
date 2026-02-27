@@ -4,7 +4,7 @@ import './navitem.css';
 
 const Navitem1 = (props) => {
     return ( <li>
-        <Link className='link' to={props.link}>{props.title}</Link>
+        <Link id='link' className={props.state3} to={props.link}>{props.title}</Link>
     </li> );
 }
 export default Navitem1;

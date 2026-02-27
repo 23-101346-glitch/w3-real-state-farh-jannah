@@ -1,11 +1,10 @@
 .s1product {
     display: flex;
     width: 100%;
-    max-width: 1074px;
+    max-width: 1300px;
     flex-direction: column;
     padding: 0 16px;
 }
-
 .pdiv1 {
     display: flex;
     width: 100%;
