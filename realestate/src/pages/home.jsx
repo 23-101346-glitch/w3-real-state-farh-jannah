@@ -81,10 +81,14 @@ const Home = () => {
                     <SecHead style3='secHeading1' title='Featured Developments' sub1="Curated Selection" sub2="Explore handpicked residential and commercial projects across Egypt." />   
                 </div>
                 <div className='whychooseusdiv1'>
+                    {/* 1 */}
                        <Property img={propertyimg1} location="Downtown" title="Palm Hills Residences" price="3,500,000" />
-
+                    {/* 2 */}
+                    <Property img={propertyimg1} location="Downtown" title="Palm Hills Residences" price="3,500,000" />
+                    {/* 3 */}
+                    <Property img={propertyimg1} location="Downtown" title="Palm Hills Residences" price="3,500,000" />
                     </div>
-                <Button1 className="heroBtn" style2="btn1"  cta="Start Exploring" icon={arrow1} />
+                    <Button1 className="heroBtn" style2="btn1"  cta="Start Exploring" icon={arrow1} />
 
                </div>
             </section>
