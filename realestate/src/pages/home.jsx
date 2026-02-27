@@ -9,6 +9,12 @@ import b8 from "../assets/whychoose2.png"
 import b9 from "../assets/whychoose3.png"
 import sec3img from "../assets/s3img.png"
 import propertyimg1 from "./../assets/propertyimg.jpg"
+import logo1 from "./../assets/sliderimg01.png"
+import logo2 from "./../assets/sliderimg02.png"
+import logo3 from "./../assets/sliderimg03.png"
+import logo4 from "./../assets/sliderimg04.png"
+import logo5 from "./../assets/sliderimg05.png"
+import logo6 from "./../assets/sliderimg06.png"
 
 import Navbar from '../components/farh/layout/nav';
 import Stat from './../components/farh/common/herofloat';
@@ -18,6 +24,7 @@ import Button1 from '../components/farh/common/button';
 import BodyTxt from '../components/farh/common/body';
 import Footer from '../components/janna/layout/footer';
 import Property from '../components/farh/common/property';
+import Logo from '../components/farh/common/crouselLogo';
 
 const Home = () => {
     return ( <>
@@ -34,24 +41,31 @@ const Home = () => {
                     </div>                    
                     <Stat num="87+" title="Original Sites" style1="stat1" />
                     <Stat num="25" title="Installations" style1="stat2" />
-                <Button1 className="heroBtn" style2="btn1"  cta="Start Exploring" icon={arrow1} />
-                </div>
-                <div className="carousel-wrapper">
-        <div className="blurred_separator blurred_separator2">
+                    <div className="carousel-wrapper">
+        <div className="blurred_separator">
         </div>
-        <div className="blurred_separator blurred_separator2">
+        <div className=" blurred_separator2">
         </div>
         <div className="carousel" id="carousel">
-<img src={logo1} alt="" />
-<img src={logo2} alt="" />
-<img src={logo3} alt="" />
-<img src={logo4} alt="" />
-<img src={logo5} alt="" />
-<img src={logo6} alt="" />
-
+            <Logo logo={logo1} />
+            <Logo logo={logo2} />
+            <Logo logo={logo3} />
+            <Logo logo={logo4} />
+            <Logo logo={logo5} />
+            <Logo logo={logo6} />
+            <Logo logo={logo1} />
+            <Logo logo={logo2} />
+            <Logo logo={logo3} />
+            <Logo logo={logo4} />
+            <Logo logo={logo5} />
+            <Logo logo={logo6} />
         </div>
     </div>
+                <Button1 className="heroBtn" style2="btn1"  cta="Start Exploring" icon={arrow1} />
+                </div>
+                
             </section>
+            
             {/* 2 */}
             <section>
                <div className='whychooseussec'>

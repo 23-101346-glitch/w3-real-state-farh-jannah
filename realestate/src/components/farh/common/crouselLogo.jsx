@@ -1,5 +1,5 @@
 import React from 'react';
-import './carouselLogo'
+import './carouselLogo.css'
 
 const Logo = (props) => {
     return ( 
