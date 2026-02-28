@@ -20,7 +20,13 @@ import Footer from '../components/janna/layout/footer'
 import Button1 from '../components/farh/common/button'
 import Property from '../components/farh/common/property';
 import SecHead from '../components/farh/layout/secHeading';
-
+import Community from '../components/janna/common/community';
+import ca11 from '../assets/ca1Container.png'
+import ca2 from '../assets/ca2.png'
+import ca3 from '../assets/ca3Container.png'
+import ca4 from '../assets/ca4Container.png'
+import ca5 from '../assets/ca5Container.png'
+import ca6 from '../assets/ca6Container.png'
 const Details = () => {
     return ( <>
 
@@ -103,6 +109,45 @@ const Details = () => {
                 
             </div>
         </section>
+            
+            <section>
+                <div className='communitydiv'>
+                    <div className='ca1' >
+                        <h2 className='catext'>Community Amenities</h2>
+                        <div className='cagrid'>
+                            <Community 
+                            
+                            caicon={ca11}
+                            catext='High-Speed Internet'/>
+                              <Community 
+                            stylee="two"
+                            caicon={ca2}
+                            catext='Fitness Center'/>
+                               <Community 
+                            stylee="three"
+                            caicon={ca3}
+                            catext='24/7 Security'/>
+                                <Community 
+                            stylee="four"
+                            caicon={ca4}
+                            catext='Landscaped Gardens'/>
+                              <Community 
+                            stylee="five"
+                            caicon={ca5}
+                            catext='Covered Parking'/>
+                               <Community 
+                            stylee="six"
+                            caicon={ca6}
+                            catext='Restaurant & Café'/>
+                        </div>
+                    </div>
+                    <div className='locationdiv'>
+                         <h2 className='catext'>location</h2>
+                         <div className='locphoto'></div>
+                    </div>
+                </div>
+            </section>
+
          <section>
                <div className='whychooseussec'>
                  <div className="container ">
