@@ -23,7 +23,7 @@ ul {
 }
 nav{
     display: flex;
-    width: fill-available;
+    width: stretch;
     justify-content: center;
     align-items: center;
 }

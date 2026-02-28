@@ -1,0 +1,20 @@
+.contactusd{
+    display: flex;
+height: 36px;
+align-items: center;
+gap: 18px;
+flex-shrink: 0;
+align-self: stretch;
+}
+.iconsizee{
+    width: 30px;
+height: 30px;
+}
+.infooo{
+    color: var(--mainText, #EAEAEA);
+font-family: 'Inter';
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+line-height: 36px; /* 150% */
+}
