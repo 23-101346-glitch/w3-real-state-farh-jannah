@@ -1,6 +1,7 @@
 import React from 'react';
 import Navbar from '../components/farh/layout/nav';
 import Property from '../components/farh/common/property';
+import SecHead from '../components/farh/layout/secHeading';
 
 import heroimg2 from './../assets/heroimg01.png'
 import Searchbar from '../components/farh/layout/searchbar';
@@ -11,6 +12,7 @@ import propertyimg4 from "./../assets/cardimg04.jpg"
 import propertyimg5 from "./../assets/cardimg05.jpg"
 import propertyimg6 from "./../assets/cardimg06.jpg"
 import Swipe from '../components/janna/common/swipe';
+import Review from '../components/farh/common/reviews';
 
 const Properties = () => {
     return ( <>
@@ -91,6 +93,14 @@ const Properties = () => {
                     </div>
                     <Swipe swipe="swipediv swipediv2" />
                 </div>
+            </section>
+            <section>
+               <div className='whychooseussec'>
+                 <div className="container ">
+                    <SecHead style3='secHeading1' title='What Customers Think' sub1="Reviews" sub2="Explore handpicked residential and commercial projects across Egypt." />   
+                </div>
+                <Review name="Omar Wafa, Egypt"  text="“Investing with Maison Luxeuse was the best decision we've made. Their properties are a class apart.”"/>
+               </div>
             </section>
     </main>
     </> );
