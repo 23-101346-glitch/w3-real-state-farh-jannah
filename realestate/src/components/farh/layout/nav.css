@@ -113,4 +113,8 @@ gap: 22px;
 header{
     padding: 22px 15px;
 }
+.logo{
+    width: auto;
+    display: flex;
+}
 }

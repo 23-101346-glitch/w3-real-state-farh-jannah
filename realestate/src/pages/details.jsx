@@ -112,7 +112,7 @@ const Details = () => {
         </section>
             
             <section>
-                <div className='communitydiv'>
+                <div className='container communitydiv'>
                     <div className='ca1' >
                         <h2 className='catext'>Community Amenities</h2>
                         <div className='cagrid'>
