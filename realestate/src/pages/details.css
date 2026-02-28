@@ -59,12 +59,15 @@ section{
 
 .iframediv{
     display: flex;
-width: 1074px;
+width: 100%;
 flex-direction: column;
-align-items: flex-end;
 gap: 38px;
 height: 1074px;
-background-color: #F4A235;
+align-items: center;
+}
+.iframee{
+    width: 100%;
+    height: 950px;
 }
 .propertydes {
     display: flex;

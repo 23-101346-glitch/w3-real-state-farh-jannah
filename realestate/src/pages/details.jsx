@@ -72,7 +72,8 @@ const Details = () => {
         </section>
         <section>
            <div className='iframediv'>
-                <iframe  src="https://www.3dvista.com/samples/real_estate_virtual_tour.html" title='vr' frameborder="0"></iframe>
+                <iframe  className='iframee' src="https://www.3dvista.com/samples/real_estate_virtual_tour.html" title='vr' frameborder="0"></iframe>
+             <Button1 className="heroBtn" style2="btn1"  cta="Enter Immersive View" />
            </div>
         </section>
         <section>
