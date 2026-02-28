@@ -13,7 +13,7 @@ import propertyimg5 from "./../assets/cardimg05.jpg"
 import propertyimg6 from "./../assets/cardimg06.jpg"
 import Swipe from '../components/janna/common/swipe';
 import Review from '../components/farh/common/reviews';
-
+import Footer from '../components/janna/layout/footer';
 const Properties = () => {
     return ( <>
     <Navbar />
@@ -114,6 +114,7 @@ const Properties = () => {
                </div>
             </section>
     </main>
+    <Footer />
     </> );
 }
  
