@@ -161,6 +161,12 @@ button{
     gap: 40px;
      animation: scrollRight 20s linear infinite;
 }
+.carousel-wrapper2{
+    overflow: scroll;
+}
+.carousel2{
+    animation: none;
+}
  .blurred_separator, .blurred_separator2{
     position: absolute;
     background: var(--mainBg);

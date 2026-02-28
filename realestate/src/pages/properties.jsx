@@ -99,7 +99,18 @@ const Properties = () => {
                  <div className="container ">
                     <SecHead style3='secHeading1' title='What Customers Think' sub1="Reviews" sub2="Explore handpicked residential and commercial projects across Egypt." />   
                 </div>
-                <Review name="Omar Wafa, Egypt"  text="“Investing with Maison Luxeuse was the best decision we've made. Their properties are a class apart.”"/>
+<div className="carousel-wrapper">
+    <div className="blurred_separator">
+                        </div>
+                        <div className=" blurred_separator2">
+                        </div>
+                <div className="carousel carousel2">
+                    <Review name="Omar Wafa, Egypt"  text="“Investing with Maison Luxeuse was the best decision we've made. Their properties are a class apart.”"/>
+                <Review name="Francois Digol, France"  text="“Investing with Maison Luxeuse was the best decision we've made. Their properties are a class apart.”"/>
+                <Review name="Omar Wafa, Egypt"  text="“Investing with EgyRealty was the best decision we've made. Their properties are a class apart.”"/>
+                </div>
+
+</div>
                </div>
             </section>
     </main>

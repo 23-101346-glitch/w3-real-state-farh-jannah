@@ -1,0 +1,27 @@
+h3{
+    color: var(--mainText, #EAEAEA);
+text-align: center;
+font-family: "Playfair Display";
+font-size: 36px;
+font-style: italic;
+font-weight: 500;
+line-height: 100%; /* 36px */
+}
+.revCard{
+    display: flex;
+width: 438px;
+padding: 57px 22px;
+flex-direction: column;
+gap: 10px;
+flex-shrink: 0;
+align-items: center;
+border-radius: 9px;
+border: 0.2px solid var(--accent, #EC994B);
+background: var(--secondaryBg, #221C21);
+}
+.revCard p{
+    text-align: center;
+}
+.revCard img{
+    max-width: 228px;
+}
