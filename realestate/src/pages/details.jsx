@@ -72,7 +72,7 @@ const Details = () => {
         </section>
         <section>
            <div className='iframediv'>
-            
+                <iframe  src="https://www.3dvista.com/samples/real_estate_virtual_tour.html" title='vr' frameborder="0"></iframe>
            </div>
         </section>
         <section>
