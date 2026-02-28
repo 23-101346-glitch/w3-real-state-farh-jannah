@@ -27,6 +27,7 @@ import ca3 from '../assets/ca3Container.png'
 import ca4 from '../assets/ca4Container.png'
 import ca5 from '../assets/ca5Container.png'
 import ca6 from '../assets/ca6Container.png'
+import Floorplans from '../components/janna/common/floorplans';
 const Details = () => {
     return ( <>
 
@@ -147,7 +148,34 @@ const Details = () => {
                     </div>
                 </div>
             </section>
-
+        <section  >
+            <div className='floorplansdiv'>
+                  <SecHead style3='secHeading1' title='Floorplans'  />   
+                  <div className='fpp1'>
+                    <div className='fpp'>
+                        <Floorplans 
+                        fdtext='Living'
+                        fdsize='14 2" × 15 7'/>
+                           <Floorplans 
+                        fdtext='Kitchen'
+                        fdsize='11 7" × 1 11'/>
+                           <Floorplans 
+                        fdtext='Dining'
+                        fdsize='14 2" × 15 7'/>
+                           <Floorplans 
+                        fdtext='Laundry'
+                        fdsize='14 2" × 15 7'/>
+                           <Floorplans 
+                        fdtext='WC'
+                        fdsize='14 2" × 15 7'/>
+                          <Floorplans 
+                        fdtext='Total SQ'
+                        fdsize='2007 sq ft'/>
+                    </div>
+                    <div className='fpimg'></div>
+                  </div>
+            </div>
+        </section>
          <section>
                <div className='whychooseussec'>
                  <div className="container ">
