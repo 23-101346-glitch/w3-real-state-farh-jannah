@@ -147,11 +147,13 @@ background-color: #F4A235;
 .newline {
     display: block;
     margin-top: 0.5em;
+    align-self: flex-start;
+    display: flex;
 }
 
 .readmore {
     display: inline-flex;
-    width: auto;
+   
     padding: 10px 16px;
     justify-content: center;
     align-items: center;
